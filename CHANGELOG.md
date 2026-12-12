@@ -1,3 +1,11 @@
+# Changelog
+
+## [1.4.0](https://github.com/4OH4-Ltd/ed.leisure.timetables/compare/v1.3.3...v1.4.0) (2026-12-12)
+
+### Features
+
+* Adds release-it config ([#29](https://github.com/4OH4-Ltd/ed.leisure.timetables/issues/29)) ([aefaead](https://github.com/4OH4-Ltd/ed.leisure.timetables/commit/aefaead6a9a145d50952f258da645f6e6fb08f6c))
+
 ## [1.3.3](https://github.com/4OH4-Ltd/ed.leisure.timetables/compare/v1.3.2...v1.3.3) (2026-12-12)
 
 
@@ -148,6 +156,6 @@
 * **ui:** open session detail modal when clicking timetable entries ([f65a0d6](https://github.com/4OH4-Ltd/ed.leisure.timetables/commit/f65a0d6a7b82cd7f7a9d7c095f69817505c4280b))
 * **ui:** render dashed location suffix on second line in sticky location column ([93a2d8b](https://github.com/4OH4-Ltd/ed.leisure.timetables/commit/93a2d8b11962fde2b81d4c53eb05b6ea1167760b))
 
-# Changelog
+
 
 All notable changes to this project will be documented in this file.

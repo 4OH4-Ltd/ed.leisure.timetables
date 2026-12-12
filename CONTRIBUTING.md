@@ -4,8 +4,10 @@ Thanks for contributing to Edinburgh Leisure Timetables.
 
 ## Setup
 
+Use the latest Node.js 22 release (at least 22.22.2).
+
 ```bash
-npm install
+npm ci
 npm run fetch:data
 npm run build
 ```

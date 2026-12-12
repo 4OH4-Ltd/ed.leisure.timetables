@@ -1,3 +1,10 @@
+## [1.3.3](https://github.com/4OH4-Ltd/ed.leisure.timetables/compare/v1.3.2...v1.3.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* Package Version Bumps for Patches ([#28](https://github.com/4OH4-Ltd/ed.leisure.timetables/issues/28)) ([aa4a631](https://github.com/4OH4-Ltd/ed.leisure.timetables/commit/aa4a6312531de9b24931523ff082aff28f6cd280))
+
 ## [1.3.2](https://github.com/4OH4-Ltd/ed.leisure.timetables/compare/v1.3.1...v1.3.2) (2026-08-02)
 
 

@@ -59,9 +59,10 @@ GitHub Pages deploys automatically via `.github/workflows/deploy-pages.yml` on:
 
 ## Releases & Versioning
 
-- Semantic releases run on push to `main` via `.github/workflows/release.yml`.
+- Release It runs on push to `main` via `.github/workflows/release.yml`.
 - Conventional Commits determine version bumps.
 - Releases update `package.json`, `package-lock.json`, and `CHANGELOG.md`, then publish a GitHub Release.
+- The app is not published to npm.
 - Deployed app shows the current package version in the header.
 
 ## Contributing
